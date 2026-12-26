@@ -1,0 +1,10 @@
+.venv/
+runs/
+__pycache__/
+*.pyc
+*.pt
+*.onnx
+.pytest_cache/
+samples/*.mp4
+samples/*.wav
+samples/*.ogv
